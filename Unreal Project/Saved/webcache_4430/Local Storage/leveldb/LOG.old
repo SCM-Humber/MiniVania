@@ -1,3 +1,5 @@
-2026/03/05-23:42:16.929 248c Reusing MANIFEST C:/Users/mardn/Documents/Unreal_Projects/Milestone/Saved/webcache_4430\Local Storage\leveldb/MANIFEST-000001
-2026/03/05-23:42:16.930 248c Recovering log #3
-2026/03/05-23:42:16.930 248c Reusing old log C:/Users/mardn/Documents/Unreal_Projects/Milestone/Saved/webcache_4430\Local Storage\leveldb/000003.log 
+2026/04/20-18:07:08.562 b6c4 Creating DB C:/Users/skudd/OneDrive - Humber Polytechnic/Github/Semester2/MiniVania/Stephen/Unreal Project/Saved/webcache_4430\Local Storage\leveldb since it was missing.
+2026/04/20-18:07:08.572 b6c4 Reusing MANIFEST C:/Users/skudd/OneDrive - Humber Polytechnic/Github/Semester2/MiniVania/Stephen/Unreal Project/Saved/webcache_4430\Local Storage\leveldb/MANIFEST-000001
+2026/04/20-18:17:35.750 baf4 Level-0 table #5: started
+2026/04/20-18:17:35.753 baf4 Level-0 table #5: 74188 bytes OK
+2026/04/20-18:17:35.755 baf4 Delete type=0 #3
